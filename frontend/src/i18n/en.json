@@ -1,0 +1,124 @@
+{
+  "app": {
+    "name": "Ameet",
+    "search": "Search..."
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "meetings": "Meetings",
+    "actionItems": "Action Items",
+    "search": "Search",
+    "analytics": "Analytics",
+    "settings": "Settings"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "totalMeetings": "Total Meetings",
+    "hoursRecorded": "Hours Recorded",
+    "pendingItems": "Pending Items",
+    "thisWeek": "This Week",
+    "recentMeetings": "Recent Meetings",
+    "pendingActions": "Urgent Tasks",
+    "quickRecord": "Quick Record"
+  },
+  "meetings": {
+    "title": "Meetings",
+    "new": "New Meeting",
+    "upload": "Upload File",
+    "record": "Record",
+    "noMeetings": "No meetings yet",
+    "status": {
+      "pending": "Pending",
+      "processing": "Processing",
+      "completed": "Completed",
+      "failed": "Failed"
+    },
+    "detail": {
+      "summary": "Summary",
+      "transcript": "Transcript",
+      "actionItems": "Action Items",
+      "topics": "Topics",
+      "followUps": "Follow-ups"
+    },
+    "fields": {
+      "title": "Title",
+      "participants": "Participants",
+      "language": "Language",
+      "duration": "Duration",
+      "date": "Date"
+    }
+  },
+  "record": {
+    "title": "Record / Upload",
+    "startRecording": "Start Recording",
+    "stopRecording": "Stop Recording",
+    "uploadFile": "Drag file here or click to browse",
+    "processing": "Processing...",
+    "steps": {
+      "upload": "Upload",
+      "transcribe": "Transcribe",
+      "analyze": "Analyze",
+      "complete": "Complete"
+    }
+  },
+  "actionItems": {
+    "title": "Action Items Board",
+    "pending": "Pending",
+    "inProgress": "In Progress",
+    "done": "Done",
+    "cancelled": "Cancelled",
+    "addTask": "Add Task",
+    "noItems": "No items",
+    "overdue": "Overdue",
+    "exportCsv": "Export CSV"
+  },
+  "search": {
+    "title": "Semantic Search",
+    "placeholder": "Search across all transcripts...",
+    "noResults": "No results found",
+    "relevance": "Relevance"
+  },
+  "analytics": {
+    "title": "Analytics",
+    "meetingsPerWeek": "Meetings per Week",
+    "avgDuration": "Average Duration",
+    "completionRate": "Task Completion Rate",
+    "topParticipants": "Top Participants"
+  },
+  "settings": {
+    "title": "Settings",
+    "profile": "Profile",
+    "integrations": "Integrations",
+    "webhooks": "Webhooks",
+    "apiKeys": "API Keys",
+    "appearance": "Appearance",
+    "language": "Language",
+    "theme": "Theme",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  },
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "confirm": "Confirm",
+    "back": "Back",
+    "export": "Export",
+    "copy": "Copy",
+    "download": "Download"
+  },
+  "auth": {
+    "login": "Login",
+    "register": "Register",
+    "email": "Email",
+    "password": "Password",
+    "name": "Name",
+    "loginError": "Invalid email or password",
+    "logout": "Logout"
+  }
+}

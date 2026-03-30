@@ -1,0 +1,124 @@
+{
+  "app": {
+    "name": "Ameet",
+    "search": "חיפוש..."
+  },
+  "nav": {
+    "dashboard": "לוח בקרה",
+    "meetings": "פגישות",
+    "actionItems": "משימות",
+    "search": "חיפוש",
+    "analytics": "אנליטיקס",
+    "settings": "הגדרות"
+  },
+  "dashboard": {
+    "title": "לוח בקרה",
+    "totalMeetings": "סה\"כ פגישות",
+    "hoursRecorded": "שעות הקלטה",
+    "pendingItems": "משימות ממתינות",
+    "thisWeek": "פגישות השבוע",
+    "recentMeetings": "פגישות אחרונות",
+    "pendingActions": "משימות דחופות",
+    "quickRecord": "הקלטה מהירה"
+  },
+  "meetings": {
+    "title": "פגישות",
+    "new": "פגישה חדשה",
+    "upload": "העלאת קובץ",
+    "record": "הקלטה",
+    "noMeetings": "אין פגישות עדיין",
+    "status": {
+      "pending": "ממתין",
+      "processing": "מעבד",
+      "completed": "הושלם",
+      "failed": "נכשל"
+    },
+    "detail": {
+      "summary": "סיכום",
+      "transcript": "תמלול",
+      "actionItems": "משימות",
+      "topics": "נושאים",
+      "followUps": "המשך טיפול"
+    },
+    "fields": {
+      "title": "כותרת",
+      "participants": "משתתפים",
+      "language": "שפה",
+      "duration": "משך",
+      "date": "תאריך"
+    }
+  },
+  "record": {
+    "title": "הקלטה / העלאה",
+    "startRecording": "התחל הקלטה",
+    "stopRecording": "עצור הקלטה",
+    "uploadFile": "גרור קובץ לכאן או לחץ לבחירה",
+    "processing": "מעבד...",
+    "steps": {
+      "upload": "העלאה",
+      "transcribe": "תמלול",
+      "analyze": "ניתוח",
+      "complete": "הושלם"
+    }
+  },
+  "actionItems": {
+    "title": "לוח משימות",
+    "pending": "ממתין",
+    "inProgress": "בטיפול",
+    "done": "הושלם",
+    "cancelled": "בוטל",
+    "addTask": "הוסף משימה",
+    "noItems": "אין משימות",
+    "overdue": "באיחור",
+    "exportCsv": "ייצוא CSV"
+  },
+  "search": {
+    "title": "חיפוש סמנטי",
+    "placeholder": "חפש בכל התמלולים...",
+    "noResults": "לא נמצאו תוצאות",
+    "relevance": "רלוונטיות"
+  },
+  "analytics": {
+    "title": "אנליטיקס",
+    "meetingsPerWeek": "פגישות לפי שבוע",
+    "avgDuration": "משך פגישה ממוצע",
+    "completionRate": "שיעור השלמת משימות",
+    "topParticipants": "משתתפים מובילים"
+  },
+  "settings": {
+    "title": "הגדרות",
+    "profile": "פרופיל",
+    "integrations": "אינטגרציות",
+    "webhooks": "Webhooks",
+    "apiKeys": "מפתחות API",
+    "appearance": "מראה",
+    "language": "שפה",
+    "theme": "ערכת נושא",
+    "light": "בהיר",
+    "dark": "כהה",
+    "system": "מערכת"
+  },
+  "common": {
+    "save": "שמור",
+    "cancel": "ביטול",
+    "delete": "מחק",
+    "edit": "ערוך",
+    "loading": "טוען...",
+    "error": "שגיאה",
+    "success": "הצלחה",
+    "confirm": "אישור",
+    "back": "חזרה",
+    "export": "ייצוא",
+    "copy": "העתק",
+    "download": "הורדה"
+  },
+  "auth": {
+    "login": "התחברות",
+    "register": "הרשמה",
+    "email": "אימייל",
+    "password": "סיסמה",
+    "name": "שם",
+    "loginError": "אימייל או סיסמה שגויים",
+    "logout": "התנתקות"
+  }
+}
